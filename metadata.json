@@ -1,0 +1,7 @@
+{
+  "name": "Attaris Restaurant",
+  "description": "A premium dining experience website featuring a custom CMS, reservation system, and dynamic menu management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
